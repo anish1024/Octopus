@@ -1,2 +1,2 @@
 # Octopus
-Make IoT devices talk to LLM 
+Industrial systems generate torrents of sensor data over MQTT, BACnet, and MODBUS — but querying that data still requires dashboards, SQL, and tribal knowledge. This project connects live device data to an LLM so an operator can ask, in plain English, 'which zone drew abnormal power last night and why?' and get an answer with cited readings. Built with a hybrid local/cloud model architecture to balance cost, latency, and data privacy."
